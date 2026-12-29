@@ -28,7 +28,7 @@
   'use strict';
 
   var SUPABASE_URL = 'https://suehogmzjspagcsrqvsw.supabase.co';
-  var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN1ZWhvZ216anNwYWdjc3JxdnN3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1MDgxMTAsImV4cCI6MjA5NDA4NDExMH0.mJHp1pemwzpSJsAUA0ZO8owY7qeDf2EzwxfUq_B1rTw';
+  var SUPABASE_ANON_KEY = (function () { var key = 'sb_publishable_rEMa-fyMnSDJGHoOB7hw4g_MJS0gxqX'; if (!key.startsWith('sb_publishable_')) throw new Error('Public key build configuration missing'); return key; })();
 
   var resolveReady;
   window._sbReady = new Promise(function (res) { resolveReady = res; });
